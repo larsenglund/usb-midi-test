@@ -1,0 +1,3 @@
+mido>=1.3.0
+python-rtmidi>=1.5.0
+rtmidi2>=0.2.0
